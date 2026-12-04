@@ -1,0 +1,16 @@
+<odoo>
+    <data>
+      <record id="partner_alfonso" model="res.partner">
+        <field name="name">Alfonso</field>
+      </record>
+      <record id="partner_manuel" model="res.partner">
+        <field name="name">Manuel</field>
+      </record>
+      <record id="partner_sonia" model="res.partner">
+        <field name="name">Sonia</field>
+      </record>
+      <record id="partner_ana" model="res.partner">
+        <field name="name">Ana</field>
+      </record>
+    </data>
+</odoo>

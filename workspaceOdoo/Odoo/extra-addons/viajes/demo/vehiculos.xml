@@ -1,0 +1,27 @@
+<odoo>
+    <record id="vehiculo_simca" model="viajes.vehiculo">
+        <field name="modelo">1000 Rallye 3 1976</field>
+        <field name="marca">Simca</field>
+        <field name="propietario_id" ref="partner_alfonso"/>
+    </record>
+    <record id="vehiculo_seat" model="viajes.vehiculo">
+        <field name="modelo">124 FL-80 1978</field>
+        <field name="marca">Seat</field>
+        <field name="propietario_id" ref="partner_manuel"/>
+    </record>
+    <record id="vehiculo_peugeot" model="viajes.vehiculo">
+        <field name="modelo">308 GT-line 2018</field>
+        <field name="marca">Peugeot</field>
+        <field name="propietario_id" ref="partner_sonia"/>
+    </record>
+    <record id="vehiculo_seat2" model="viajes.vehiculo">
+        <field name="modelo">Ibiza 2000</field>
+        <field name="marca">Seat</field>
+        <field name="propietario_id" ref="partner_ana"/>
+    </record>
+    <record id="vehiculo_citroen" model="viajes.vehiculo">
+        <field name="modelo">C2 2007</field>
+        <field name="marca">Citröen</field>
+        <field name="propietario_id" ref="partner_ana"/>
+    </record>
+</odoo>
