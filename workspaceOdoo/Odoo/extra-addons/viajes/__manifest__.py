@@ -10,8 +10,9 @@
         'views/vehiculo.xml', 
         'views/viaje.xml',
         'views/relaciones.xml',
+        'views/partner.xml',
         'views/menus.xml'
-    ],
+        ],
     'demo': [
         'demo/demo.xml',
         'demo/vehiculos.xml'
